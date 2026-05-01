@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: Runners.Cucumber6Reports
+-------------------------------------------------------------------------------
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 28.371 s - in Runners.Cucumber6Reports
